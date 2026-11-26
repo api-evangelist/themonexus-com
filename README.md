@@ -1,4 +1,4 @@
-# themonexus-com
+# The Monexus
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-themonexus-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://themonexus.com/
+The Monexus is a news and data aggregation platform offering real-time terminal access to geopolitical events, financial market information, and live wire updates. It provides APIs for accessing breaking news, event timelines, and source documents, targeting analysts, journalists, and developers needing up-to-date intelligence. The service includes a terminal interface, API documentation, and standards references, aiming to deliver comprehensive, timely data across multiple domains.
+
+**Areas:** News · Data · API · Real-time · Geopolitics
+
+## The Monexus on APIs.io
+
+Everything profiled for The Monexus is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/themonexus-com/](https://apis.io/providers/themonexus-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (32)
+
+- [The Monexus Agentpay API](https://apis.io/apis/themonexus-com/themonexus-com-agentpay-api/) — The Agentpay API from The Monexus — 1 operation(s) for agentpay.
+- [The Monexus Agentpay Latest API](https://apis.io/apis/themonexus-com/themonexus-com-agentpay-latest-api/) — The Agentpay Latest API from The Monexus — 1 operation(s) for agentpay latest.
+- [The Monexus Archive Full API](https://apis.io/apis/themonexus-com/themonexus-com-archive-full-api/) — The Archive Full API from The Monexus — 1 operation(s) for archive full.
+- [The Monexus Article API](https://apis.io/apis/themonexus-com/themonexus-com-article-api/) — The Article API from The Monexus — 1 operation(s) for article.
+- [The Monexus Articles API](https://apis.io/apis/themonexus-com/themonexus-com-articles-api/) — The Articles API from The Monexus — 1 operation(s) for articles.
+- [The Monexus Capex API](https://apis.io/apis/themonexus-com/themonexus-com-capex-api/) — The Capex API from The Monexus — 1 operation(s) for capex.
+- [The Monexus Capex Summary API](https://apis.io/apis/themonexus-com/themonexus-com-capex-summary-api/) — The Capex Summary API from The Monexus — 1 operation(s) for capex summary.
+- [The Monexus Catalogues API](https://apis.io/apis/themonexus-com/themonexus-com-catalogues-api/) — The Catalogues API from The Monexus — 1 operation(s) for catalogues.
+- [The Monexus Categories API](https://apis.io/apis/themonexus-com/themonexus-com-categories-api/) — The Categories API from The Monexus — 1 operation(s) for categories.
+- [The Monexus Context API](https://apis.io/apis/themonexus-com/themonexus-com-context-api/) — The Context API from The Monexus — 1 operation(s) for context.
+- [The Monexus Deals API](https://apis.io/apis/themonexus-com/themonexus-com-deals-api/) — The Deals API from The Monexus — 1 operation(s) for deals.
+- [The Monexus Deals Hot API](https://apis.io/apis/themonexus-com/themonexus-com-deals-hot-api/) — The Deals Hot API from The Monexus — 1 operation(s) for deals hot.
+- [The Monexus Deals Search API](https://apis.io/apis/themonexus-com/themonexus-com-deals-search-api/) — The Deals Search API from The Monexus — 1 operation(s) for deals search.
+- [The Monexus Dump API](https://apis.io/apis/themonexus-com/themonexus-com-dump-api/) — The Dump API from The Monexus — 1 operation(s) for dump.
+- [The Monexus Feed API](https://apis.io/apis/themonexus-com/themonexus-com-feed-api/) — The Feed API from The Monexus — 1 operation(s) for feed.
+- [The Monexus Funding API](https://apis.io/apis/themonexus-com/themonexus-com-funding-api/) — The Funding API from The Monexus — 1 operation(s) for funding.
+- [The Monexus Funding Latest API](https://apis.io/apis/themonexus-com/themonexus-com-funding-latest-api/) — The Funding Latest API from The Monexus — 1 operation(s) for funding latest.
+- [The Monexus Funding Search API](https://apis.io/apis/themonexus-com/themonexus-com-funding-search-api/) — The Funding Search API from The Monexus — 1 operation(s) for funding search.
+- [The Monexus Modelwatch API](https://apis.io/apis/themonexus-com/themonexus-com-modelwatch-api/) — The Modelwatch API from The Monexus — 1 operation(s) for modelwatch.
+- [The Monexus Modelwatch Latest API](https://apis.io/apis/themonexus-com/themonexus-com-modelwatch-latest-api/) — The Modelwatch Latest API from The Monexus — 1 operation(s) for modelwatch latest.
+- [The Monexus Modelwatch Search API](https://apis.io/apis/themonexus-com/themonexus-com-modelwatch-search-api/) — The Modelwatch Search API from The Monexus — 1 operation(s) for modelwatch search.
+- [The Monexus Product API](https://apis.io/apis/themonexus-com/themonexus-com-product-api/) — The Product API from The Monexus — 1 operation(s) for product.
+- [The Monexus Sample API](https://apis.io/apis/themonexus-com/themonexus-com-sample-api/) — The Sample API from The Monexus — 1 operation(s) for sample.
+- [The Monexus Thread API](https://apis.io/apis/themonexus-com/themonexus-com-thread-api/) — The Thread API from The Monexus — 1 operation(s) for thread.
+- [The Monexus Threads API](https://apis.io/apis/themonexus-com/themonexus-com-threads-api/) — The Threads API from The Monexus — 1 operation(s) for threads.
+- [The Monexus Transcripts Context API](https://apis.io/apis/themonexus-com/themonexus-com-transcripts-context-api/) — The Transcripts Context API from The Monexus — 1 operation(s) for transcripts context.
+- [The Monexus Transcripts Episode API](https://apis.io/apis/themonexus-com/themonexus-com-transcripts-episode-api/) — The Transcripts Episode API from The Monexus — 1 operation(s) for transcripts episode.
+- [The Monexus Transcripts Search API](https://apis.io/apis/themonexus-com/themonexus-com-transcripts-search-api/) — The Transcripts Search API from The Monexus — 1 operation(s) for transcripts search.
+- [The Monexus Transcripts Sentiment API](https://apis.io/apis/themonexus-com/themonexus-com-transcripts-sentiment-api/) — The Transcripts Sentiment API from The Monexus — 1 operation(s) for transcripts sentiment.
+- [The Monexus Verticals API](https://apis.io/apis/themonexus-com/themonexus-com-verticals-api/) — The Verticals API from The Monexus — 1 operation(s) for verticals.
+- [The Monexus Verticals Latest API](https://apis.io/apis/themonexus-com/themonexus-com-verticals-latest-api/) — The Verticals Latest API from The Monexus — 1 operation(s) for verticals latest.
+- [The Monexus Wire API](https://apis.io/apis/themonexus-com/themonexus-com-wire-api/) — The Wire API from The Monexus — 1 operation(s) for wire.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [The Monexus Agentic Access](https://apis.io/agentic-access/themonexus-com/themonexus-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [The Monexus API Rules](https://apis.io/rules/themonexus-com/themonexus-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [The Monexus Domain Security](https://apis.io/security/themonexus-com/themonexus-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://themonexus.com/)
+
+## API Evangelist rating
+
+**Kin Score 23.6** — emerging · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 40.6 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 28.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/themonexus-com/](https://apis.io/providers/themonexus-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for The Monexus: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/themonexus-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
